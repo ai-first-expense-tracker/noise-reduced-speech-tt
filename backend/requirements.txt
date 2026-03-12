@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+websockets
+noisereduce
+numpy
+scipy
+google-genai
+python-dotenv

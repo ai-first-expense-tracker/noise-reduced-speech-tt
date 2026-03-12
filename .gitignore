@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+backend/venv/
+
+# Environment variables
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+
+# Logs
+*.log
+config.bat
